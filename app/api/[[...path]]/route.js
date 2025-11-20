@@ -322,32 +322,32 @@ export async function DELETE(request, { params }) {
     }
 
     if (path === 'programs') {
-      await prisma.program.delete({ where: { id } });
+      await prisma.program.delete({ where: { id: parseInt(id) } });
       return jsonResponse({ message: 'Deleted' });
     }
 
     if (path === 'faculty') {
-      await prisma.faculty.delete({ where: { id } });
+      await prisma.faculty.delete({ where: { id: parseInt(id) } });
       return jsonResponse({ message: 'Deleted' });
     }
 
     if (path === 'announcements') {
-      await prisma.announcement.delete({ where: { id } });
+      await prisma.announcement.delete({ where: { id: parseInt(id) } });
       return jsonResponse({ message: 'Deleted' });
     }
 
     if (path === 'events') {
-      await prisma.event.delete({ where: { id } });
+      await prisma.event.delete({ where: { id: parseInt(id) } });
       return jsonResponse({ message: 'Deleted' });
     }
 
     if (path === 'gallery') {
-      await prisma.gallery.delete({ where: { id } });
+      await prisma.gallery.delete({ where: { id: parseInt(id) } });
       return jsonResponse({ message: 'Deleted' });
     }
 
     if (path === 'applications') {
-      await prisma.application.delete({ where: { id } });
+      await prisma.application.delete({ where: { id: parseInt(id) } });
       return jsonResponse({ message: 'Deleted' });
     }
 
